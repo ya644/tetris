@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+  <meta name="theme-color" content="#090d18">
+  <title>Neon Blocks — Tetris</title>
+  <link rel="stylesheet" href="/static/style.css">
+  <script src="/static/game.js" defer></script>
+</head>
+<body>
+  <main class="shell">
+    <header class="topbar"><a class="brand" href="/" aria-label="Neon Blocks 홈"><span class="brand-icon">▦</span><span>NEON<span class="accent">BLOCKS</span></span></a><span class="top-note">CLASSIC ARCADE · 01</span><button id="sound-toggle" class="icon-button" aria-label="사운드 켜기/끄기" title="사운드">♫</button></header>
+    <section class="hero"><div><div class="eyebrow"><i></i> READY PLAYER ONE</div><h1>STACK. <span>CLEAR.</span><br>REPEAT.</h1><p class="subtitle">한 줄씩 쌓고, 기록을 경신하세요.</p></div><div class="hero-mark" aria-hidden="true">T<span>!</span></div></section>
+    <section class="game-layout" aria-label="테트리스 게임">
+      <aside class="side-column left-column">
+        <div class="panel stat-panel"><div class="panel-label">SCORE <span>점수</span></div><div id="score" class="score-value">000000</div><div class="divider"></div><div class="mini-stats"><div><span class="panel-label">BEST</span><strong id="best">000000</strong></div><div><span class="panel-label">LINES</span><strong id="lines">00</strong></div></div></div>
+        <div class="panel preview-panel"><div class="panel-label">HOLD <span>보관</span></div><canvas id="hold" width="140" height="90" aria-label="보관 블록"></canvas><div class="hold-hint">C 또는 Shift</div></div>
+        <div class="panel level-panel"><div class="level-top"><span class="panel-label">LEVEL <span>레벨</span></span><strong id="level">01</strong></div><div class="progress"><i id="progress"></i></div><div class="level-caption">NEXT LEVEL <span id="next-level">02</span></div></div>
+      </aside>
+      <div class="board-wrap"><div class="board-frame"><canvas id="board" width="300" height="600" aria-label="테트리스 보드" role="img"></canvas><div id="overlay" class="overlay"><div class="overlay-card"><div id="overlay-kicker" class="overlay-kicker">READY?</div><h2 id="overlay-title">READY TO<br>PLAY?</h2><p id="overlay-copy">블록을 쌓아 최고의 기록을 만드세요.</p><button id="start-button" class="primary-button">게임 시작 <span>→</span></button></div></div></div><div class="board-foot"><span><i class="live-dot"></i> <span id="status">READY</span></span><span>10 × 20 GRID</span></div></div>
+      <aside class="side-column right-column"><div class="panel preview-panel next-panel"><div class="panel-label">UP NEXT <span>다음 블록</span></div><canvas id="next" width="140" height="480" aria-label="다음 블록 미리보기"></canvas></div><div class="panel goal-panel"><span class="goal-icon">✦</span><div><strong>YOUR GOAL</strong><p>완벽한 한 줄을<br>만들어 보세요.</p></div></div><button id="pause-button" class="secondary-button" disabled>Ⅱ <span>일시정지</span></button></aside>
+    </section>
+    <section class="controls"><div class="controls-heading"><span>HOW TO PLAY</span><span class="control-line"></span><span>조작 방법</span></div><div class="key-list"><div class="key-item"><span class="keycap">←</span><span class="keycap">→</span><span>이동</span></div><div class="key-item"><span class="keycap">↑</span><span>회전</span></div><div class="key-item"><span class="keycap">↓</span><span>빠르게 내리기</span></div><div class="key-item"><span class="keycap wide">SPACE</span><span>하드 드롭</span></div><div class="key-item"><span class="keycap">C</span><span>보관</span></div><div class="key-item"><span class="keycap">P</span><span>일시정지</span></div></div><div class="touch-controls"><button data-action="left" aria-label="왼쪽">←</button><button data-action="rotate" aria-label="회전">↻</button><button data-action="down" aria-label="아래">↓</button><button data-action="right" aria-label="오른쪽">→</button><button data-action="drop" aria-label="하드 드롭">⇊</button><button data-action="hold" aria-label="보관">C</button></div></section>
+    <footer><span>© 2026 NEON BLOCKS</span><span>BUILT FOR THE NEXT HIGH SCORE <b>✦</b></span></footer>
+  </main>
+</body>
+</html>
